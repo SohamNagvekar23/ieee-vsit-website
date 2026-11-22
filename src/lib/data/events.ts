@@ -107,7 +107,7 @@ const rawEventsData: EventData[] = [
   venue: "X-004",
   title: "IEEE-WIE Day 2026",
   description:
-    "Step into the mystery of Escape Room 404: Not Found, an interactive escape room experience organized as part of IEEE-WIE Day. A missing student, a deleted project archive, and a trail of cryptic clues await you Working against a 15-minute countdown, teams must decode messages, investigate digital evidence, solve challenges, and distinguish genuine clues from misleading ones. Each discovery brings them closer to recovering the missing files and uncovering the truth behind the mysterious system error.Think critically, collaborate with your team, and follow the evidence. The clock is ticking—can you find what’s not found?",
+    "Escape Room 404: Not Found was an IEEE Day activity by IEEE-WIE VSIT that combined coding, cybersecurity-inspired puzzles, QR-based clues, and logical challenges into an immersive escape room experience. Teams tackled Python debugging, virtual locks, and hidden clues, putting their technical and problem-solving skills to the test.",
   shortDescription:
     "Escape Room 404: Not Found is an IEEE-WIE Day challenge where teams solve tech-themed puzzles, uncover hidden clues, and race to recover a missing digital archive in just 15 minutes.",
   image: "/posters/ieee-day-2026.png",
