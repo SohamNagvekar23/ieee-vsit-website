@@ -263,7 +263,28 @@ const rawEventsData: EventData[] = [
     image: "WIE Day Celebration", // Update this with the official WIE Day poster
     category: "empowerment",
   },
-
+  { 
+    id: "IEEE-WORKSHOP-CYBERFORTIX-2026",
+  slug: "IEEE-WORKSHOP-CYBERFORTIX-2026",
+  year: 2026,
+  date: "11TH DECEMBER 2026",
+  eventDate: "2026-12-11",
+  time: "3.00 PM - 5:00 PM",
+  venue: "",
+  title: "BEYOND THE FIREWALL- CYBERFORTIX",
+  description:"A hands-on workshop on cybersecurity, ethical hacking, and penetration testing, where participants will learn to identify vulnerabilities, secure systems, and understand the importance of cybersecurity in the digital age.",  
+  shortDescription:
+    "",
+  image: "/posters/IEEE-WORKSHOP-CYBERFORTIX-2026.png",
+  category: "WORKSHOP",
+  featured: false,
+  registration: {
+    enabled: true,
+    platform: "luma",
+    url: "https://luma.com/libcod2u",
+    eventId: "libcod2u",
+  },
+  }
   // -------------------------------------------------------------------------
   // Copy-paste template for a new UPCOMING event with Luma registration.
   // Uncomment and fill in to publish it. See EVENTS_GUIDE.md for full steps.
