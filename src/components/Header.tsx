@@ -189,7 +189,7 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, hideJoinButton = false, cus
             )}
           </div>
         </div>
-        <a href="/join-IEEE-WIE" className="bg-blue-600 hover:bg-blue-700 text-xs font-bold py-2 px-3 rounded-lg transition-colors duration-300">Join IEEE-WIE</a>
+          <a href="#join" onClick={e => handleNavClick(e, '#join')} className="bg-blue-600 hover:bg-blue-700 text-xs font-bold py-2 px-3 rounded-lg transition-colors duration-300">Join IEEE-WIE</a>
       </nav>
       
       {/* Desktop Header */}
@@ -250,7 +250,7 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, hideJoinButton = false, cus
         {hideJoinButton ? (
           customButton || <div className="w-24 lg:w-32"></div>
         ) : (
-          <a href="/join-IEEE-WIE" className="bg-blue-600 hover:bg-blue-700 text-sm lg:text-base font-bold py-2 lg:py-3 px-3 lg:px-6 rounded-lg transition-colors duration-300 whitespace-nowrap">Join IEEE-WIE</a>
+           <a href="#join" onClick={e => handleNavClick(e, '#join')} className="bg-blue-600 hover:bg-blue-700 text-sm lg:text-base font-bold py-2 lg:py-3 px-3 lg:px-6 rounded-lg transition-colors duration-300 whitespace-nowrap">Join IEEE-WIE</a>
         )}
       </nav>
       {/* Mobile Menu Dropdown */}
@@ -303,8 +303,7 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, hideJoinButton = false, cus
             </div>
           ) : null
         ) : (
-          <a href="/join-IEEE-WIE" className="block py-4 px-6 text-lg hover:bg-gray-800/80 text-white border-b border-gray-700/30 transition-colors touch-manipulation" style={{ minHeight: '56px', display: 'flex', alignItems: 'center' }}>Join IEEE-WIE</a>
-        )}
+          <a href="#join" onClick={e => handleNavClick(e, '#join')} className="block py-4 px-6 text-lg hover:bg-gray-800/80 text-white border-b border-gray-700/30 transition-colors touch-manipulation" style={{ minHeight: '56px', display: 'flex', alignItems: 'center' }}>Join IEEE-WIE</a>        )}
       </div>
     </header>
   );

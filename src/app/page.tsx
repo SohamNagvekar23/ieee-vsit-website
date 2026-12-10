@@ -7,6 +7,7 @@ import EventsSection from '../components/EventsSection';
 import PastEventsSection from '../components/PastEventsSection';
 import DomainsSection from '../components/DomainsSection';
 import TeamSection from '../components/TeamSection';
+import EnquirySection from '../components/EnquirySection';
 import Footer from '../components/Footer';
 
 export default function Home() {
@@ -77,6 +78,7 @@ export default function Home() {
         <EventsSection />
         <PastEventsSection />
         <DomainsSection />
+        <EnquirySection />
         <TeamSection wieCore={false} />
       </main>
       <Footer />
