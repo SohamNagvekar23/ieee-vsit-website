@@ -2,7 +2,7 @@
 import React, {useState} from "react";
 
 //Recipient Email-ID. The sender domain can only be the VSIT domain
-const WEB3FORMS_ACCESS_KEY = "";
+const WEB3FORMS_ACCESS_KEY = "2db8b314-2c61-491d-bdab-e8b7769a48d4";
 const COLLEGE_EMAIL_DOMAIN = "vsit.edu.in";
 const EMAIL_PATTERN = new RegExp(
     `^[^\\s@]+@${COLLEGE_EMAIL_DOMAIN.replace(/\./g, "\\.")}$`,
