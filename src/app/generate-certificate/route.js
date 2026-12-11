@@ -135,7 +135,7 @@ export async function POST(req) {
       thickness: 2,
       color: rgb(0.23, 0.13, 0.33),
     });
-    const description = "For participating in “Escape Room 404: Not Found”, a tech-themed interactive escape room challenge organized as part of IEEE-WIE Day by the IEEE-WIE-WIE VSIT Student Branch.";
+    const description = "For participating in “Beyond the Firewall”, a cybersecurity workshop organized by IEEE-WIE VSIT Student Branch in association with Cyberfortix Technologies, featuring hands-on ethical hacking activities on 11th December 2026.";
     const maxWidth = 1520;
     const lineHeight = 46;
     let descLines = [];
