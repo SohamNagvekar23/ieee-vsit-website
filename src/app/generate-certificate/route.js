@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import fs from 'fs-extra';
 import path from 'path';
-import { PDFDocument, rgb } from 'pdf-lib';
+import { BlendMode, PDFDocument, rgb } from 'pdf-lib';
 import fontkit from '@pdf-lib/fontkit'; // Use @pdf-lib/fontkit for Next.js
 
 // --- Helper function to get asset paths ---
@@ -101,9 +101,17 @@ export async function POST(req) {
     pdfDoc.registerFontkit(fontkit);
     const page = pdfDoc.addPage([2000, 1414]);
 
-    const bgBytes = fs.readFileSync(getAssetPath('certificate-template.png'));
+    const bgBytes = fs.readFileSync(getAssetPath('certificate-template-cyberfortix.png'));
     const bgImage = await pdfDoc.embedPng(bgBytes);
     page.drawImage(bgImage, { x: 0, y: 0, width: 2000, height: 1414 });
+
+    // Event partner logo. This template has the other three logos resized to leave room for it.
+    // Multiply hides the logo's white background against the paper texture.
+    const partnerLogoBytes = fs.readFileSync(getAssetPath('Cyberfortix-logo.png'));
+    const partnerLogo = await pdfDoc.embedPng(partnerLogoBytes);
+    const partnerLogoWidth = 271;
+    const partnerLogoHeight = partnerLogoWidth * (partnerLogo.height / partnerLogo.width);
+    page.drawImage(partnerLogo, { x: 1584, y: 1143, width: partnerLogoWidth, height: partnerLogoHeight, blendMode: BlendMode.Multiply });
 
     const ibarraFontBytes = fs.readFileSync(getAssetPath('fonts/IbarraRealNova-VariableFont_wght.ttf'));
     const latoFontBytes = fs.readFileSync(getAssetPath('fonts/Lato-Regular.ttf'));
